@@ -1,27 +1,27 @@
 class Vuio < Formula
   desc "A cross-platform, DLNA/UPnP media server in Rust"
   homepage "https://github.com/vuiodev/vuio"
-  version "0.0.57"
+  version "0.0.58"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vuiodev/vuio/releases/download/v0.0.57/vuio-macos-arm64.tar.gz"
-      sha256 "940ff5d9f864763f86fd837fb87afff394d83311a3c3a1da462d793240a68215"
+      url "https://github.com/vuiodev/vuio/releases/download/v0.0.58/vuio-macos-arm64.tar.gz"
+      sha256 "7db1d5397ae7a6cf120b24eb9d30c4ded370058f1de1338858e5db2e1fca195b"
     else
-      url "https://github.com/vuiodev/vuio/releases/download/v0.0.57/vuio-macos-x86_64.tar.gz"
-      sha256 "f76f01164a64f2698f23878148bf0ac48f13b37148e4ef6c935ef9570dc31bcc"
+      url "https://github.com/vuiodev/vuio/releases/download/v0.0.58/vuio-macos-x86_64.tar.gz"
+      sha256 "8d0371b312e91048e380a62ebbbc6c72e0524a2a369951dc6f82333fbcb4e9eb"
     end
 
   elsif OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vuiodev/vuio/releases/download/v0.0.57/vuio-linux-arm64.tar.gz"
-      sha256 "500ab5d28b580cbd4fec3509ccdbca746cda1442c071103aec564cc387d0a0c4"
+      url "https://github.com/vuiodev/vuio/releases/download/v0.0.58/vuio-linux-arm64.tar.gz"
+      sha256 "7990a19fd75cb1fc4ea565120c43d04fcf7905ecb0513ef3f7c3a9fb60d87645"
     elsif Hardware::CPU.arm?
-      url "https://github.com/vuiodev/vuio/releases/download/v0.0.57/vuio-linux-armv7.tar.gz"
-      sha256 "c4b4b1332978497ac87a5afe314066413c9aefed12e5f2ffa03d082161d7ac86"
+      url "https://github.com/vuiodev/vuio/releases/download/v0.0.58/vuio-linux-armv7.tar.gz"
+      sha256 "561f2ee26de9388cd5a5b063c0f3cc36e66804929459e112e985ccbfec28b1b5"
     else
-      url "https://github.com/vuiodev/vuio/releases/download/v0.0.57/vuio-linux-x86_64.tar.gz"
-      sha256 "114c427059f638bdcac0057d7ef9b6bb423bfb3709ff858ae89624e193989373"
+      url "https://github.com/vuiodev/vuio/releases/download/v0.0.58/vuio-linux-x86_64.tar.gz"
+      sha256 "e02e76b5dc75bc1b212dbe9eb8a52ecd653c4d379a3a58190365625e4b00d792"
     end
   end
 
